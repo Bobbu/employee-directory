@@ -9,6 +9,16 @@ export const mockEmployees: Employee[] = [
     email: 'sarah.chen@company.com',
     phone: '+1 415-555-0101',
     avatar: 'https://i.pravatar.cc/150?img=1',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/sarahchen',
+      x: 'https://x.com/sarahchen_ceo',
+      facebook: 'https://facebook.com/sarah.chen.sf'
+    },
+    bio: {
+      short: 'Visionary leader with 15+ years in tech. Passionate about building inclusive, high-performing teams and transformative products.',
+      resume: 'https://example.com/resumes/sarah-chen-cv.pdf',
+      interests: 'Angel investing, mentoring women in tech, marathon running, sustainable business practices'
+    },
     location: {
       city: 'San Francisco',
       state: 'CA',
@@ -30,6 +40,16 @@ export const mockEmployees: Employee[] = [
     email: 'marcus.johnson@company.com',
     phone: '+1 512-555-0102',
     avatar: 'https://i.pravatar.cc/150?img=3',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/marcusjohnson-tech',
+      x: 'https://x.com/marcusj_dev',
+      facebook: ''
+    },
+    bio: {
+      short: 'Engineering leader specializing in scalable architectures and cloud-native solutions. Former AWS principal engineer.',
+      resume: 'https://example.com/resumes/marcus-johnson-cv.pdf',
+      interests: 'Open source contributions, AI/ML, electric vehicles, BBQ competitions'
+    },
     location: {
       city: 'Austin',
       state: 'TX',
@@ -51,6 +71,16 @@ export const mockEmployees: Employee[] = [
     email: 'emma.wilson@company.com',
     phone: '+44 20-7123-4567',
     avatar: 'https://i.pravatar.cc/150?img=5',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/emmawilson-vp',
+      x: 'https://x.com/emma_tech_lead',
+      facebook: 'https://facebook.com/emma.wilson.london'
+    },
+    bio: {
+      short: 'Building engineering teams that deliver. Cambridge CS grad, ex-Google, passionate about developer experience and team culture.',
+      resume: 'https://example.com/resumes/emma-wilson-cv.pdf',
+      interests: 'Rock climbing, technical writing, diversity in tech initiatives, British comedy'
+    },
     location: {
       city: 'London',
       state: '',
@@ -72,6 +102,16 @@ export const mockEmployees: Employee[] = [
     email: 'raj.patel@company.com',
     phone: '+91 98765-43210',
     avatar: 'https://i.pravatar.cc/150?img=7',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/rajpatel-dev',
+      x: 'https://x.com/raj_codes',
+      facebook: ''
+    },
+    bio: {
+      short: 'Full-stack developer with expertise in React, Node.js, and distributed systems. IIT alumnus with 8 years of experience.',
+      resume: 'https://example.com/resumes/raj-patel-cv.pdf',
+      interests: 'Cricket, competitive programming, teaching coding to underprivileged kids, Indian classical music'
+    },
     location: {
       city: 'Bangalore',
       state: 'Karnataka',
@@ -93,6 +133,16 @@ export const mockEmployees: Employee[] = [
     email: 'lisa.martinez@company.com',
     phone: '+1 310-555-0105',
     avatar: 'https://i.pravatar.cc/150?img=9',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/lisamartinez-pm',
+      x: 'https://x.com/lisa_product',
+      facebook: 'https://facebook.com/lisa.martinez.la'
+    },
+    bio: {
+      short: 'Customer-obsessed product manager with a track record of launching successful B2B SaaS products. Stanford MBA.',
+      resume: 'https://example.com/resumes/lisa-martinez-cv.pdf',
+      interests: 'User research, design thinking workshops, surfing, sustainable fashion'
+    },
     location: {
       city: 'Los Angeles',
       state: 'CA',
@@ -114,6 +164,16 @@ export const mockEmployees: Employee[] = [
     email: 'yuki.tanaka@company.com',
     phone: '+81 3-1234-5678',
     avatar: 'https://i.pravatar.cc/150?img=10',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/yukitanaka-ux',
+      x: 'https://x.com/yuki_designs',
+      facebook: ''
+    },
+    bio: {
+      short: 'Human-centered designer focused on creating delightful, accessible experiences. Award-winning work in fintech and healthcare.',
+      resume: 'https://example.com/resumes/yuki-tanaka-portfolio.pdf',
+      interests: 'Origami, minimalist architecture, accessibility advocacy, Japanese calligraphy'
+    },
     location: {
       city: 'Tokyo',
       state: '',
@@ -135,6 +195,16 @@ export const mockEmployees: Employee[] = [
     email: 'david.thompson@company.com',
     phone: '+1 212-555-0107',
     avatar: 'https://i.pravatar.cc/150?img=11',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/davidthompson-marketing',
+      x: 'https://x.com/david_mktg',
+      facebook: 'https://facebook.com/david.thompson.nyc'
+    },
+    bio: {
+      short: 'Growth marketing expert with 12 years driving revenue for B2B tech companies. Specializing in content strategy and demand gen.',
+      resume: 'https://example.com/resumes/david-thompson-cv.pdf',
+      interests: 'Jazz music, craft cocktails, Broadway shows, data visualization'
+    },
     location: {
       city: 'New York',
       state: 'NY',
@@ -156,6 +226,16 @@ export const mockEmployees: Employee[] = [
     email: 'sophie.laurent@company.com',
     phone: '+33 1-2345-6789',
     avatar: 'https://i.pravatar.cc/150?img=16',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/sophielaurent-hr',
+      x: '',
+      facebook: 'https://facebook.com/sophie.laurent.paris'
+    },
+    bio: {
+      short: 'People-first HR professional building inclusive workplaces. Expert in talent acquisition, employee engagement, and DEI initiatives.',
+      resume: 'https://example.com/resumes/sophie-laurent-cv.pdf',
+      interests: 'Wine tasting, contemporary art, employee wellness programs, French cinema'
+    },
     location: {
       city: 'Paris',
       state: '',
@@ -177,6 +257,16 @@ export const mockEmployees: Employee[] = [
     email: 'carlos.rodriguez@company.com',
     phone: '+52 55-1234-5678',
     avatar: 'https://i.pravatar.cc/150?img=12',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/carlosrodriguez-sales',
+      x: 'https://x.com/carlos_sales_mx',
+      facebook: 'https://facebook.com/carlos.rodriguez.mx'
+    },
+    bio: {
+      short: 'Results-driven sales leader with expertise in LATAM markets. Consistently exceeding quotas through relationship building.',
+      resume: 'https://example.com/resumes/carlos-rodriguez-cv.pdf',
+      interests: 'Soccer, salsa dancing, entrepreneurship, Mexican cuisine, travel photography'
+    },
     location: {
       city: 'Mexico City',
       state: '',
@@ -198,6 +288,16 @@ export const mockEmployees: Employee[] = [
     email: 'anna.schmidt@company.com',
     phone: '+49 30-12345678',
     avatar: 'https://i.pravatar.cc/150?img=20',
+    socials: {
+      linkedIn: 'https://linkedin.com/in/annaschmidt-devops',
+      x: 'https://x.com/anna_k8s',
+      facebook: ''
+    },
+    bio: {
+      short: 'Infrastructure automation enthusiast. Kubernetes certified, focusing on CI/CD pipelines and cloud security best practices.',
+      resume: 'https://example.com/resumes/anna-schmidt-cv.pdf',
+      interests: 'Berlin techno scene, cycling, automation tools, environmental sustainability, board games'
+    },
     location: {
       city: 'Berlin',
       state: '',

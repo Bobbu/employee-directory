@@ -6,6 +6,16 @@ export interface Employee {
   email: string;
   phone: string;
   avatar: string;
+  socials: {
+    linkedIn: string;
+    x: string;
+    facebook: string;
+  };
+  bio: {
+    short: string;
+    resume: string;
+    interests: string;
+  };
   location: {
     city: string;
     state: string;

@@ -1,13 +1,38 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { mockEmployees } from '@/lib/mockData';
 import EmployeeList from '@/components/EmployeeList';
 import EmployeeMap from '@/components/EmployeeMap';
-import { Map, List, Users } from 'lucide-react';
+import { Map, List, Users, Loader2 } from 'lucide-react';
 
 export default function Home() {
   const [viewMode, setViewMode] = useState<'list' | 'map'>('list');
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    // Simulate initial loading
+    const timer = setTimeout(() => {
+      setIsLoading(false);
+    }, 800);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (isLoading) {
+    return (
+      <div className="min-h-screen flex flex-col items-center justify-center bg-gray-50">
+        <div className="flex flex-col items-center space-y-4">
+          <Loader2 className="w-12 h-12 text-blue-600 animate-spin" />
+          <div className="flex items-center space-x-2">
+            <Users className="w-6 h-6 text-blue-600" />
+            <h2 className="text-xl font-semibold text-gray-900">Loading Employee Directory</h2>
+          </div>
+          <p className="text-gray-600">Please wait while we load employee information...</p>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen flex flex-col">

@@ -34,7 +34,8 @@ export default function LeafletMap({ employees }: LeafletMapProps) {
 
   useEffect(() => {
     // Clean up default icon setup
-    delete (L.Icon.Default.prototype as any)._getIconUrl;
+    const proto = L.Icon.Default.prototype as unknown as { _getIconUrl?: unknown };
+    delete proto._getIconUrl;
   }, [employees]);
 
   const bounds = L.latLngBounds(
@@ -70,14 +71,14 @@ export default function LeafletMap({ employees }: LeafletMapProps) {
               {employee.name} - {localTime} {timezoneInfo.abbreviation}
             </Tooltip>
             <Popup>
-              <div className="p-2">
+              <div className="p-2 max-w-sm">
                 <div className="flex items-center space-x-3">
                   <img
                     src={employee.avatar}
                     alt={employee.name}
                     className="w-12 h-12 rounded-full"
                   />
-                  <div>
+                  <div className="flex-1">
                     <h3 className="font-semibold">{employee.name}</h3>
                     <p className="text-sm text-gray-600">{employee.position}</p>
                     <p className="text-xs text-gray-500">{employee.department}</p>
@@ -100,6 +101,46 @@ export default function LeafletMap({ employees }: LeafletMapProps) {
                       />
                     </div>
                   </div>
+                </div>
+
+                {/* Bio */}
+                {employee.bio.short && (
+                  <p className="text-xs text-gray-600 mt-2 italic line-clamp-2">
+                    {employee.bio.short}
+                  </p>
+                )}
+
+                {/* Social links and contact */}
+                <div className="flex items-center space-x-2 mt-2">
+                  <a href={`mailto:${employee.email}`} className="text-xs text-blue-600 hover:underline">
+                    Email
+                  </a>
+                  {employee.socials.linkedIn && (
+                    <>
+                      <span className="text-gray-400">•</span>
+                      <a
+                        href={employee.socials.linkedIn}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs text-blue-600 hover:underline"
+                      >
+                        LinkedIn
+                      </a>
+                    </>
+                  )}
+                  {employee.bio.resume && (
+                    <>
+                      <span className="text-gray-400">•</span>
+                      <a
+                        href={employee.bio.resume}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs text-blue-600 hover:underline"
+                      >
+                        Resume
+                      </a>
+                    </>
+                  )}
                 </div>
               </div>
             </Popup>
